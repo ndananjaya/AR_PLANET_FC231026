@@ -125,6 +125,7 @@ GameObject:
   - component: {fileID: 3635270595793323079}
   - component: {fileID: 6579798378819765371}
   - component: {fileID: 972049745241758403}
+  - component: {fileID: 5098499112744419232}
   m_Layer: 0
   m_Name: Earth
   m_TagString: Untagged
@@ -241,6 +242,20 @@ MonoBehaviour:
   center: {fileID: 2959054511435743161}
   orbitSpeed: 30
   spinSpeed: 90
+--- !u!114 &5098499112744419232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 481555004248331737}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989d3c2fbb5fb7c49aabc2f00cc08143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Planet
+  planetName: Earth
+  fact: Our home. About 71% of its surface is covered by water. One day is 24 hours.
 --- !u!1 &2333236707585289190
 GameObject:
   m_ObjectHideFlags: 0
@@ -254,6 +269,7 @@ GameObject:
   - component: {fileID: 8507932158248025516}
   - component: {fileID: 1944828734722167003}
   - component: {fileID: 9050624870667208412}
+  - component: {fileID: 5737156083235175990}
   m_Layer: 0
   m_Name: Mars
   m_TagString: Untagged
@@ -369,6 +385,20 @@ MonoBehaviour:
   center: {fileID: 2959054511435743161}
   orbitSpeed: 22
   spinSpeed: 80
+--- !u!114 &5737156083235175990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2333236707585289190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989d3c2fbb5fb7c49aabc2f00cc08143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Planet
+  planetName: Mars
+  fact: The Red Planet. The red colour comes from iron oxide (rust) in its soil. It has the tallest volcano in the solar system, Olympus Mons.
 --- !u!1 &2879911914391089859
 GameObject:
   m_ObjectHideFlags: 0
@@ -378,6 +408,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2989000191149433511}
+  - component: {fileID: 6988046635395320231}
   m_Layer: 0
   m_Name: SolarSystem
   m_TagString: Untagged
@@ -405,6 +436,20 @@ Transform:
   - {fileID: 6201373599773218296}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6988046635395320231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2879911914391089859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23627532dbded4c40acc13853aa57b41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchGestures
+  minScale: 0.3
+  maxScale: 3
 --- !u!1 &3004884656359000257
 GameObject:
   m_ObjectHideFlags: 0
@@ -508,6 +553,7 @@ GameObject:
   - component: {fileID: 2514595839545375270}
   - component: {fileID: 3142085009623947419}
   - component: {fileID: 4306000351153632789}
+  - component: {fileID: 5279350287222065037}
   m_Layer: 0
   m_Name: Saturn
   m_TagString: Untagged
@@ -624,6 +670,20 @@ MonoBehaviour:
   center: {fileID: 2959054511435743161}
   orbitSpeed: 8
   spinSpeed: 110
+--- !u!114 &5279350287222065037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7539441290650989498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989d3c2fbb5fb7c49aabc2f00cc08143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Planet
+  planetName: Saturn
+  fact: Famous for its rings made of ice and rock. It is so light that it would float in a (very big!) bathtub of water.
 --- !u!1 &7690169887695629760
 GameObject:
   m_ObjectHideFlags: 0
@@ -637,6 +697,7 @@ GameObject:
   - component: {fileID: 8557150332500026889}
   - component: {fileID: 5052497883917007516}
   - component: {fileID: 2387230598804125783}
+  - component: {fileID: 5778138591832988854}
   m_Layer: 0
   m_Name: Jupiter
   m_TagString: Untagged
@@ -752,6 +813,20 @@ MonoBehaviour:
   center: {fileID: 2959054511435743161}
   orbitSpeed: 12
   spinSpeed: 120
+--- !u!114 &5778138591832988854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7690169887695629760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989d3c2fbb5fb7c49aabc2f00cc08143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Planet
+  planetName: Jupiter
+  fact: The biggest planet. More than 1,300 Earths could fit inside it. The Great Red Spot is a giant storm.
 --- !u!1 &8673964660114066691
 GameObject:
   m_ObjectHideFlags: 0
@@ -764,6 +839,7 @@ GameObject:
   - component: {fileID: 8744658244098544234}
   - component: {fileID: 3310336650492466837}
   - component: {fileID: 2906460372683913517}
+  - component: {fileID: 2967333337673562475}
   m_Layer: 0
   m_Name: Sun
   m_TagString: Untagged
@@ -865,6 +941,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2967333337673562475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8673964660114066691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989d3c2fbb5fb7c49aabc2f00cc08143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Planet
+  planetName: Sun
+  fact: The star at the centre of our solar system. Its light takes about 8 minutes to reach Earth.
 --- !u!1 &8874320521625149808
 GameObject:
   m_ObjectHideFlags: 0
