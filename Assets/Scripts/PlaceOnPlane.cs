@@ -1,9 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UIElements;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
-using static Unity.Burst.Intrinsics.X86.Avx;
 public class PlaceOnPlane : MonoBehaviour
 {
     public ARRaycastManager raycastManager; // drag XR Origin here
